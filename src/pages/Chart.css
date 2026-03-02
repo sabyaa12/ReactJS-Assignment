@@ -1,0 +1,107 @@
+.chart-page {
+  min-height: 100vh;
+  background: #F8FAFC;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.chart-navbar {
+  height: 56px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E2E8F0;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.chart-back-btn {
+  background: none;
+  border: none;
+  font-size: 13px;
+  color: #64748B;
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.15s;
+}
+
+.chart-back-btn:hover {
+  color: #0F172A;
+}
+
+.chart-brand {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+/* Content */
+.chart-content {
+  padding: 24px 28px;
+  max-width: 860px;
+}
+
+.chart-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 4px;
+}
+
+.chart-subtitle {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0 0 20px;
+}
+
+/* Card */
+.chart-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  padding: 24px;
+  width: 100%;
+}
+
+/* Stats row */
+.chart-stats {
+  display: flex;
+  gap: 32px;
+  border-bottom: 1px solid #F1F5F9;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #94A3B8;
+}
+
+.stat-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0F172A;
+  margin-top: 3px;
+}
+
+/* Loading */
+.chart-loading {
+  text-align: center;
+  padding: 60px 0;
+  font-size: 14px;
+  color: #94A3B8;
+  margin: 0;
+}

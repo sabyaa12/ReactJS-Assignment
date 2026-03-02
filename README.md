@@ -1,16 +1,69 @@
-# React + Vite
+# Employee Portal (ReactJS Assignment)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains a sample **ReactJS** application built as part of an assignment. The app demonstrates authentication, data fetching from an API, navigation between multiple screens, and UI elements (charts, map, camera capture).
 
-Currently, two official plugins are available:
+## Screens / Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+1. **Login Page**
+   - Accepts username and password (`testuser` / `Test123`).
+   - Includes "Forgot password?" link, and a non-functional "Register" button for demonstration.
+   - Styled as a centered card with modern UI.
 
-## React Compiler
+2. **List Page**
+   - Fetches employee data from a REST API (`https://backend.jotish.in/backend_dev/gettabledata.php`).
+   - Displays employees in a grid with initials avatars, search bar, pagination, and count.
+   - Navbar contains logo, title and profile dropdown (Test User / logout).
+   - Buttons to view chart or map, plus employee count indicator.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+3. **Details Page**
+   - Navigated to by clicking a card on the list.
+   - Shows full details (salary with ₹, city, employee ID, join date) and initials avatar.
+   - Includes embedded camera component to capture a photo.
 
-## Expanding the ESLint configuration
+4. **Photo Result Page**
+   - Displays the captured image and metadata (employee name, date).
+   - Allows retake or download of the photo.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+5. **Chart Page**
+   - Accessible via "View Chart" from list page.
+   - Shows a bar chart (Recharts) of the first 10 employee salaries.
+   - Includes highest/average/lowest stats.
+
+6. **Map Page**
+   - Accessible via "View Map" from list page.
+   - Uses Leaflet to plot cities from employee data on a world map.
+   - Popups display employee counts per city.
+
+## Technical Details
+
+- React 18 + Vite bundler  
+- `react-router-dom` for navigation  
+- `axios` for API calls  
+- `recharts` for charts  
+- `leaflet` & `react-leaflet` for maps  
+- Camera functionality using native MediaDevices API  
+- Styling with CSS and Inter font  
+
+## API
+
+The app posts the following JSON to the REST endpoint:
+
+```json
+{ "username": "test", "password": "123456" }
+
+# clone the repo
+git clone <your-repo-url>
+cd employee-portal
+
+# install dependencies
+npm install
+
+# start dev server
+npm run dev
+
+Then open http://localhost:5173
+
+Notes -- 
+UI elements like forgot password and register button are non-functional placeholders.
+Credentials are hardcoded for demonstration.
+Map coordinates are manually defined for a handful of cities.
